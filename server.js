@@ -14,6 +14,7 @@ app.use(cors({
 }));
 
 app.use(express.json());
+app.use(express.static('public'));
 
 // Rate Limiter: max. 30 Anfragen pro Minute pro IP
 const limiter = rateLimit({
